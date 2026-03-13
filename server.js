@@ -10,7 +10,10 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: "https://chat-frontend-chi-weld.vercel.app",
+    origin: [
+      "http://localhost:5173",
+      "https://chat-frontend-chi-weld.vercel.app"
+    ],
     methods: ["GET", "POST"],
   },
 });
